@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balkan Grill</title>
+
+<style>
+/* Gör så att padding räknas in i storleken */
+* {
+  box-sizing: border-box;
+}
+
+/* Inställningar för hela hemsidan */
+body {
+  font-family: Arial;
+  padding: 10px;
+  background: #f1f1f1;
+}
+
+/* Sidans rubrik */
+.header {
+  padding: 30px;
+  text-align: center;
+  background: white;
+}
+
+.header h1 {
+  font-size: 50px;
+  color: #8b2e20;
+}
+
+/* Navigationsmenyn */
+.topnav {
+  overflow: hidden;
+  background-color: #333;
+}
+
+/* Länkarna i navigationsmenyn */
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Ändrar färg när man håller musen över länkarna */
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Vänstra kolumnen */
+.leftcolumn {
+  float: left;
+  width: 75%;
+}
+
+/* Högra kolumnen */
+.rightcolumn {
+  float: left;
+  width: 25%;
+  background-color: #f1f1f1;
+  padding-left: 20px;
+}
+
+/* Bildrutorna */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+.fakeimg img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Korten för innehållet */
+.card {
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* Rubrikernas färg */
+h2, h3 {
+  color: #8b2e20;
+}
+
+/* Rensar kolumnerna */
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Sidans nederdel */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #ddd;
+  margin-top: 20px;
+}
+
+/* Anpassar kolumnerna till mindre skärmar */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+/* Anpassar menyn till små skärmar */
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Sidans rubrik -->
+<div class="header">
+  <h1>Balkan Grill</h1>
+  <p>Äkta bosnisk mat med kärlek och tradition!</p>
+</div>
+
+<!-- Navigationsmenyn -->
+<div class="topnav">
+  <a href="#hem">Hem</a>
+  <a href="#meny">Vår meny</a>
+  <a href="#om">Om oss</a>
+  <a href="#kontakt" style="float:right">Kontakt</a>
+</div>
+
+<div class="row">
+
+  <!-- Vänstra kolumnen -->
+  <div class="leftcolumn">
+
+    <div class="card" id="hem">
+      <h2>Välkommen till Balkan Grill!</h2>
+      <h5>Smaker från Bosnien</h5>
+
+      <div class="fakeimg">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1000" alt="Grillmat">
+      </div>
+
+      <p>Upplev smaken av Bosnien!</p>
+      <p>
+        Hos Balkan Grill serverar vi traditionell bosnisk mat
+        tillagad med kärlek. Här hittar du goda grillrätter,
+        färska råvaror och klassiska recept från Balkan.
+      </p>
+    </div>
+
+    <!-- Restaurangens meny -->
+    <div class="card" id="meny">
+      <h2>Vår meny</h2>
+      <h5>Våra populäraste rätter</h5>
+
+      <div class="fakeimg">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1000" alt="Grillade maträtter">
+      </div>
+
+      <h3>Ćevapi – 129 kr</h3>
+      <p>Traditionella bosniska köttfärsrullar med bröd, lök och ajvar.</p>
+
+      <h3>Burek – 99 kr</h3>
+      <p>Traditionell bosnisk filodeg fylld med kött.</p>
+
+      <h3>Pljeskavica – 139 kr</h3>
+      <p>Saftig bosnisk hamburgare med bröd och tillbehör.</p>
+
+      <h3>Grillmix – 179 kr</h3>
+      <p>En blandning av våra godaste grillade specialiteter.</p>
+    </div>
+
+    <!-- Information om restaurangen -->
+    <div class="card" id="om">
+      <h2>Om oss</h2>
+
+      <div class="fakeimg">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000" alt="Restaurang">
+      </div>
+
+      <p>
+        Balkan Grill är en restaurang inspirerad av Bosniens
+        matkultur. Vårt mål är att sprida traditionella smaker,
+        god mat och en trevlig atmosfär.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Högra kolumnen -->
+  <div class="rightcolumn">
+
+    <div class="card">
+      <h2>Kontakt</h2>
+      <p><b>Adress:</b></p>
+      <p>Nissevägen 10</p>
+
+      <p><b>Telefon:</b></p>
+      <p>070-123 45 67</p>
+
+      <p><b>Öppettider:</b></p>
+      <p>Måndag–Fredag: 11:00–21:00</p>
+      <p>Lördag–Söndag: 12:00–22:00</p>
+    </div>
+
+    <!-- Restaurangens specialiteter -->
+    <div class="card">
+      <h3>Våra specialiteter</h3>
+
+      <div class="fakeimg">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600" alt="Grillade specialiteter">
+      </div>
+
+      <p>Ćevapi, burek och bosniska grillrätter!</p>
+    </div>
+
+    <!-- Varför välja oss -->
+    <div class="card">
+      <h3>Varför välja oss?</h3>
+      <p>Traditionella recept</p>
+      <p>God och nylagad mat</p>
+      <p>Trevlig atmosfär</p>
+      <p>Smaker från Balkan</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- Sidans footer -->
+<div class="footer" id="kontakt">
+  <h2>Balkan Grill</h2>
+  <p>Välkommen till oss – en smak av Bosnien!</p>
+  <p>Nissevägen 10 | Telefon: 070-123 45 67</p>
+  <p>© 2026 Balkan Grill</p>
+</div>
+
+</body>
+</html>
